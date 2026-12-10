@@ -1,54 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Campus Notices</title>
-    <link rel="stylesheet" href="stylesWeek2.css">
-  </head>
-  <body>
-    <h1>Campus Notices</h1>
+<head>
+  <link rel="stylesheet" href="stylesWeek2.css">
 
+  <style>
+  table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEFEMNHS</title>
+  
+</head>
+<body>
+  <header>
+    <div class="school-header">
+      <div class="logo"><img src="DEFEMNHS.png" width="100" height="100" alt="DEFEMNHS">
+    <h1>Don Eufemio F. Eriguel Memorial National High School</h1>
+    <nav>
+     <ul>
+      <li><a href="#notices">Notices</a></li>
+      <li><a href="#deadlines">Deadlines</a></li>
+      <li><a href="#submit">Post a notice</a></li>
+      
+     </ul>
+    </nav>
+    </div>
+    </div>
+    
     <form action="/search" method="get">
   <label for="q">Search notices</label>
   <input id="q" name="q" type="search" required>
+  <button type="submit">Search</button>
   <select name="category">
     <option value="academic">Academic</option>
     <option value="events">Events</option>
   </select>
-  <button type="submit">Search</button>
 </form>
 
-    <article class="notice">
-      <h2>Library hours extended</h2>
-      <img src="images/library.jpg" alt="Students studying at long tables in the library" width="600" height="400">
-      <p>The library stays open until 9 PM during midterm week.</p>
-      <p>See the <a href="notices/library.html">full library notice</a> or visit
-         <a href="https://www.dmmmsu.edu.ph" target="_blank" rel="noopener">the university website</a>.</p>
+    
+    
+</header>
+
+
+<body>
+
+<div class="article">
+
+    <article class="article-box">
+         <h1 >Welcome to Don Eufemio F. Eriguel Memorial National High School</h1>
+      <p>Building knowledge, inspiring excellence,
+        and shaping the future.</p>
+      <p>Learn more about our school and its mission.</p>
+
     </article>
 
-   <ul>
-  <li>Bring your student ID</li>
-  <li>Arrive 15 minutes early</li>
-</ul>
+    <article class="article-box">
+       <h3>About our School</h3>
+      <p>Welcome to Don Eufemio F. Eriguel Memorial National High School, located in Agoo, La Union.</p>
+        <a href="about.html">See more →</a>
+    </article>
 
-<table>
-  <caption>Enrolment schedule</caption>
-  <thead>
-    <tr><th scope="col">Year level</th><th scope="col">Date</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>1st year</td><td>12 January</td></tr>
-    <tr><td>2nd year</td><td>13 January</td></tr>
-  </tbody>
-</table>
+    <article class="article-box">
+        <h3>Enrolment Opens</h3>
+        <p>Enrollment for the next semester is now open.</p>
+        <a href="enrol.html">See more →</a>
+    </article>
+</div>
+</body>
 
-<article class="notice">
-  <h1>Enrolment opens</h1>
-  <img src="enrol.png" alt="Enrolment information">
-  <p>Click <a href="enrol.html"> here for Enroll information </a> to read more.</p>
-  <b>Posted by</b> Registrar
-  <input type="text" placeholder="Your email">
-</article>
-  </body>
+<main>
+  <div class="notices">
+    <article class="notice">
+      <h4>A Folden Silver: DEFEMNHS educators showcase Agoo culture in Dance of Colors.</h4>
+    <a href="not1.html">See more →</a>
+    </article>
+
+    <article class="notice">
+      <h4>Agyaman kami, unay!</h4>
+         <a href="not2.html">See more →</a>
+    </article>
+
+    <article class="notice">
+      <h4>DEFEMNHS joins 4th Quarter NSED, leads disaster readiness drill</h4>
+      <a href="not3.html">See more →</a>
+    </article>
+    </div>
+</main>
+  
+<section id="submit" align="center" style="border: 4px double black;">
+  <h2>Post a notice</h2>
+  <form action="#" method="post">
+    <p>
+      <label for="title">Title</label><br>
+      <input type="text" id="title" name="title" required maxlength="100">
+    </p>
+    <p>
+      <label for="category">Category</label><br>
+      <select id="category" name="category">
+        <option value="academic">Academic</option>
+        <option value="event">Event</option>
+        <option value="general">General</option>
+      </select>
+    </p>
+    <p>
+      <label for="date">Date</label><br>
+      <input type="date" id="date" name="date">
+    </p>
+    <p>
+      <label for="message">Message</label><br>
+      <textarea id="message" name="message" rows="4" required></textarea>
+    </p>
+    <p>
+      <label for="email">Your email</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+    <button type="submit">Post notice</button>
+</form>
+</section>
+
+  <footer>
+    <p>Don Eufemio F. Eriguel Memorial National High School</p>
+  </footer>
+</body>
 </html>
