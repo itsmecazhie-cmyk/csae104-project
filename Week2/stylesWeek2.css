@@ -146,4 +146,3 @@ button:hover { background: #163b69; }
   border: 2px solid #8b8b8c;
   margin: 16px;
 }
-/* Default (content-box): 300 + 20 + 20 + 2 + 2 = 344px wide on screen. */
