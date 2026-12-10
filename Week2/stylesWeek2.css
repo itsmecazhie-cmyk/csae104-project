@@ -1,0 +1,34 @@
+:root {
+  --brand: #1d4e89;
+  --surface: #ffffff;
+  --radius: 8px;
+}
+header { background: var(--brand); }
+.notice { background: var(--surface); border-radius: var(--radius); }
+
+.notice > h2 { margin-top: 0; }
+a:hover { text-decoration: underline; }
+input:focus { outline: 3px solid #1d4e89; }
+li:nth-child(even) { background: #f4f7fa; }
+
+p { color: black; }
+.notice p { color: navy; }
+p { color: gray; }
+
+* { box-sizing: border-box; }   /* optional: width now includes padding and border */
+
+.notice {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #d9e2ec;
+  margin: 16px;
+}
+/* Default (content-box): 300 + 20 + 20 + 2 + 2 = 344px wide on screen. */
+body {
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1f2933;
+  background-color: #f4f7fa;
+}
+h1 { font-size: 2rem; }
