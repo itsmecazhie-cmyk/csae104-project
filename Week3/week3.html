@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="stylesWeek3.css">
+
+  <style>
+  table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEFEMNHS</title>
+  
+</head>
+
+<body>
+
+  <header>
+    <div class="school-header">
+      <div class="logo">
+        <img src="images/DEFEMNHS.png" width="100" height="100" alt="DEFEMNHS">
+      </div>
+
+        <h1>Don Eufemio F. Eriguel Memorial National High School</h1>
+    </div>
+
+        <nav>
+    <ul>
+      <li><a href="#notices">Notices</a></li>
+      <li><a href="#deadlines">Deadlines</a></li>
+      <li><a href="#submit">Post a notice</a></li>
+    </ul>
+  </nav>
+</div>
+</header>
+    <form action="/search" method="get">
+  <label for="q">Search notices</label>
+  <input id="q" name="q" type="search" required>
+  <button type="submit">Search</button>
+  <select name="category">
+    <option value="academic">Academic</option>
+    <option value="events">Events</option>
+  </select>
+</form>
+
+    
+    
+</header>
+
+
+<body>
+
+<div class="article">
+
+    <article class="article-box">
+         <h1 >Welcome to Don Eufemio F. Eriguel Memorial National High School</h1>
+      <p>Building knowledge, inspiring excellence,
+        and shaping the future.</p>
+      <p>Learn more about our school and its mission.</p>
+
+    </article>
+
+    <article class="article-box">
+       <h3>About our School</h3>
+      <p>Welcome to Don Eufemio F. Eriguel Memorial National High School, located in Agoo, La Union.</p>
+        <a href="about.html">See more →</a>
+    </article>
+
+    <article class="article-box">
+        <h3>Enrolment Opens</h3>
+        <p>Enrollment for the next semester is now open.</p>
+        <a href="enrol.html">See more →</a>
+    </article>
+</div>
+</body>
+
+<main>
+  <div class="notices">
+    <article class="notice">
+      <h4>A Folden Silver: DEFEMNHS educators showcase Agoo culture in Dance of Colors.</h4>
+    <a href="not1.html">See more →</a>
+    </article>
+
+    <article class="notice">
+      <h4>Agyaman kami, unay!</h4>
+         <a href="not2.html">See more →</a>
+    </article>
+
+    <article class="notice">
+      <h4>DEFEMNHS joins 4th Quarter NSED, leads disaster readiness drill</h4>
+      <a href="not3.html">See more →</a>
+    </article>
+    </div>
+</main>
+  
+<p></p>
+<section id="submit" align="center" style="border: 4px double black;">
+  <h2>Post a notice</h2>
+  <form action="#" method="post">
+    <p>
+      <label for="title">Title</label><br>
+      <input type="text" id="title" name="title" required maxlength="100">
+    </p>
+    <p>
+      <label for="category">Category</label><br>
+      <select id="category" name="category">
+        <option value="academic">Academic</option>
+        <option value="event">Event</option>
+        <option value="general">General</option>
+      </select>
+    </p>
+    <p>
+      <label for="date">Date</label><br>
+      <input type="date" id="date" name="date">
+    </p>
+    <p>
+      <label for="message">Message</label><br>
+      <textarea id="message" name="message" rows="4" required></textarea>
+    </p>
+    <p>
+      <label for="email">Your email</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+    <button type="submit">Post notice</button>
+</form>
+</section>
+
+  <footer>
+    <p>Don Eufemio F. Eriguel Memorial National High School</p>
+  </footer>
+</body>
+</html>
