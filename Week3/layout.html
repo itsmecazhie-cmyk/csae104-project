@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layout practical</title>
+  <link rel="stylesheet" href="styleLayout.css">
+</head>
+<body>
+
+  <!-- Version 1: Flexbox -->
+  <div class="flex-layout">
+    <div class="box a">A</div>
+    <div class="box b">B</div>
+    <div class="box c">C</div>
+    <div class="box d">D</div>
+    <div class="box e">E</div>
+    <div class="box f">F</div>
+  </div>
+
+  <!-- Version 2: Grid -->
+  <div class="grid-layout">
+    <div class="box a">A</div>
+    <div class="box b">B</div>
+    <div class="box c">C</div>
+    <div class="box d">D</div>
+    <div class="box e">E</div>
+    <div class="box f">F</div>
+  </div>
+
+  <!--
+    Which was easier? Grid was easier for this layout, because I could
+    describe the rows and columns directly (3 columns, A spans all, E spans 2)
+    instead of working out widths with flex-basis and calc() to make the rows line up.
+  -->
+
+</body>
+</html>

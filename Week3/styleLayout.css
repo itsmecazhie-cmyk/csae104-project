@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- Shared box style ---------- */
+
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.a { background: #e74c3c; }
+.b { background: #e67e22; }
+.c { background: #f1c40f; color: #333; }
+.d { background: #2ecc71; }
+.e { background: #3498db; }
+.f { background: #9b59b6; }
+
+/* ---------- Version 1: Flexbox ---------- */
+
+.flex-layout {
+  --gap: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap);
+  margin-bottom: 40px;
+}
+
+/* A takes the whole row */
+.flex-layout .a { flex: 0 0 100%; }
+
+/* B, C, D: three equal columns */
+.flex-layout .b,
+.flex-layout .c,
+.flex-layout .d {
+  flex: 0 0 calc((100% - 2 * var(--gap)) / 3);
+}
+
+/* E is two columns wide, F is one column wide */
+.flex-layout .e { flex: 0 0 calc((100% - 2 * var(--gap)) / 3 * 2 + var(--gap)); }
+.flex-layout .f { flex: 0 0 calc((100% - 2 * var(--gap)) / 3); }
+
+/* ---------- Version 2: Grid ---------- */
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* A spans all columns */
+.grid-layout .a { grid-column: 1 / -1; }
+
+/* E spans two columns */
+.grid-layout .e { grid-column: span 2; }
