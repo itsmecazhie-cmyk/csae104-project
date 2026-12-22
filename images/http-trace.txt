@@ -1,0 +1,4 @@
+Request URL: https://example.com/
+Request method: GET
+Status Code: 200 OK (from disk cache)
+Content Type: text/html; charset=utf-8
