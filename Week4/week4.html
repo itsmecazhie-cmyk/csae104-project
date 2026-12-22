@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEFEMNHS</title>
+  <link rel="stylesheet" href="stylesWeek4.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="week3.html">
+        <img src="../images/DEFEMNHS.png" width="64" height="64" alt="DEFEMNHS logo">
+        <span class="brand-name">Don Eufemio F. Eriguel Memorial National High School</span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#deadlines">Deadlines</a></li>
+          <li><a href="#submit">Post a notice</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <form class="search" action="/search" method="get" role="search">
+      <label class="sr-only" for="q">Search notices</label>
+      <input id="q" name="q" type="search" placeholder="Search notices" required>
+      <select name="category" aria-label="Category">
+        <option value="academic">Academic</option>
+        <option value="events">Events</option>
+      </select>
+      <button type="submit">Search</button>
+    </form>
+
+    <section class="hero">
+      <div>
+        <h1>Welcome to Don Eufemio F. Eriguel Memorial National High School</h1>
+        <p class="tagline">Building knowledge, inspiring excellence, and shaping the future.</p>
+        <p>Learn more about our school and its mission.</p>
+      </div>
+      <img class="hero-logo" src="../images/DEFEMNHS.png" width="220" height="220" alt="">
+    </section>
+
+    <section class="info">
+      <article class="card">
+        <h2>About our School</h2>
+        <p>Welcome to Don Eufemio F. Eriguel Memorial National High School, located in Agoo, La Union.</p>
+        <a href="about.html">See more →</a>
+      </article>
+      <article class="card">
+        <h2>Enrolment Opens</h2>
+        <p>Enrollment for the next semester is now open.</p>
+        <a href="enrol.html">See more →</a>
+      </article>
+    </section>
+
+    <section id="notices">
+      <h2 class="section-title">Notices</h2>
+      <div class="notices">
+        <article class="notice">
+  
+            <h3>A Golden Silver: DEFEMNHS educators showcase Agoo culture in Dance of Colors.</h3>
+            <a href="../notHTML/not1.html">See more →</a>
+          
+        </article>
+        <article class="notice">
+          <h3>DepEd equips 31 DEFEMNHS educators with Apple MacBook Neo laptops!</h3>
+          <a href="../notHTML/not2.html">See more →</a>
+        </article>
+        <article class="notice">
+          <h3>DEFEMNHS joins 4th Quarter NSED, leads disaster readiness drill</h3>
+          <a href="../notHTML/not3.html">See more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="submit" class="form-card">
+      <h2>Post a notice</h2>
+      <form class="notice-form" action="#" method="post">
+        <div class="field wide">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" required maxlength="100">
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="academic">Academic</option>
+            <option value="event">Event</option>
+            <option value="general">General</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date">
+        </div>
+        <div class="field wide">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="field wide">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <button type="submit">Post notice</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Don Eufemio F. Eriguel Memorial National High School</p>
+  </footer>
+
+</body>
+</html>
