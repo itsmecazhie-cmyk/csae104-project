@@ -166,25 +166,9 @@ body > footer:not(.site-footer) p { margin: 0; }
 
 .back { position: absolute; top: 0.75rem; left: 0.75rem; padding: 0.6rem 1.4rem; font-size: 1.15rem; font-weight: 700; color: #0f2a5c; background: #ffc531; border-radius: 999px; text-decoration: none; }
 
-/* ========== js-practice theme ========== */
-
-/* Splash, Log in, Register */
-body.splash, body:has(#login), body:has(#register) { background: var(--sky); padding: 1rem 0; }
-body:has(#login) > main, body:has(#register) > main { width: min(26rem, 92vw); padding: 2rem; gap: 1rem; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--sun); border-radius: var(--radius); box-shadow: var(--shadow); }
-body:has(#login) h1, body:has(#register) h1 { margin: 0; color: var(--navy); }
-body:has(#login) main p, body:has(#register) main p { margin: 0; }
-body.splash > main { width: min(34rem, 92vw); padding: 2.5rem 1.5rem; gap: 1rem; color: #fff; background: linear-gradient(120deg, var(--navy), var(--blue)); border-bottom: 6px solid var(--sun); border-radius: 16px; box-shadow: var(--shadow); }
-body.splash h1, body.splash p { margin: 0; }
-.splash .bar { background: rgba(255, 255, 255, 0.25); }
-.splash .bar span { background: var(--sun); }
-.splash .btn { color: var(--navy); background: var(--sun); border: 2px solid var(--sun); border-radius: 999px; }
-.splash .btn.alt { color: #fff; background: transparent; }
-body:has(#login) .btn, body:has(#register) .btn { margin: 0; color: #fff; background: var(--blue); border: 0; border-radius: 999px; }
-body:has(#login) .btn:hover, body:has(#register) .btn:hover { background: var(--blue-bright); }
-
-/* Notices page */
-body:has(#list) > h1 { margin: 0; padding: 1.5rem 1rem; text-align: center; color: #fff; background: linear-gradient(120deg, var(--navy), var(--blue)); border-bottom: 5px solid var(--sun); }
-body:has(#list) > p, body:has(#list) > #search, body:has(#list) > #list { display: block; width: min(50rem, 92%); margin: 1.25rem auto; }
-body:has(#list) > p { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: 1.15rem; font-weight: 700; color: var(--navy); }
-#list { padding: 0; list-style: none; }
-#list li { margin-bottom: 1rem; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--blue); border-radius: var(--radius); box-shadow: var(--shadow); }
+/* ---------- Sign in / Sign up / Log out ---------- */
+.auth-area { display: flex; gap: 0.6rem; margin-left: auto; }
+.auth-box { padding: 0.35rem; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.35); border-radius: var(--radius); }
+.auth-box a { display: block; padding: 0.45rem 1.1rem; font-weight: 700; color: var(--navy); background: var(--sun); border-radius: 8px; text-decoration: none; }
+.auth-box a:hover { background: #fff; }
+.welcome-user { margin: 0 0 0.5rem; font-size: clamp(1.2rem, 3vw, 1.6rem); font-weight: 800; color: var(--sun); }
